@@ -1,0 +1,9 @@
+{
+  "base": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+  "context": "code-only",
+  "providers": ["Proofline", "CodeRabbit"],
+  "cases": {
+    "01": {"head": "b42257746fa78caad922340082a2a27ed00cdeb8", "expected": ["history-timestamp-tie"]},
+    "08": {"head": "f869d7c350ead2a39bbb37b1e5b24aa4cbaa790a", "expected": []}
+  }
+}
